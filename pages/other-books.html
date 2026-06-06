@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Other Books by Equipping Hands Ministries — Kingdom resources for the serious believer." />
+  <title>Other Books | The Church &amp; Kiss of Death</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .book-listing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      transition: var(--transition);
+      margin-bottom: 28px;
+    }
+    .book-listing-card:hover {
+      border-color: var(--border);
+      box-shadow: var(--shadow-card);
+      transform: translateY(-2px);
+    }
+    .book-listing-cover {
+      background: linear-gradient(145deg, #1a0a0a 0%, #2d1010 50%, #1a0808 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+      position: relative;
+    }
+    .book-listing-cover::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 10px;
+      background: linear-gradient(90deg, #0d0505 0%, #3d1515 100%);
+    }
+    .mini-cross {
+      width: 28px;
+      height: 36px;
+      position: relative;
+      margin-bottom: 12px;
+    }
+    .mini-cross::before, .mini-cross::after {
+      content: '';
+      position: absolute;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+    .mini-cross::before { width: 4px; height: 100%; left: 50%; transform: translateX(-50%); }
+    .mini-cross::after  { width: 100%; height: 4px; top: 30%; left: 0; }
+    .mini-book-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.7rem;
+      color: var(--text-primary);
+      text-align: center;
+      line-height: 1.4;
+    }
+    .book-listing-body { padding: 28px 32px; }
+    .book-listing-body h3 { font-size: 1.3rem; margin-bottom: 8px; }
+    .book-listing-body .book-genre {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+      display: block;
+    }
+    .book-listing-body p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 20px; }
+    .book-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    @media (max-width: 640px) {
+      .book-listing-card { grid-template-columns: 1fr; }
+      .book-listing-cover { min-height: 180px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="nav-logo">
+        <span class="logo-main">Equipping Hands</span>
+        <span class="logo-sub">Ministries</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="other-books.html" class="active">Other Books</a></li>
+        <li><a href="upcoming-books.html">Upcoming Books</a></li>
+        <li><a href="exploits.html">Exploits</a></li>
+      </ul>
+      <a href="../index.html#get-book" class="btn btn-primary btn-sm nav-cta">Get the Book</a>
+      <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu">
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="other-books.html">Other Books</a>
+    <a href="upcoming-books.html">Upcoming Books</a>
+    <a href="exploits.html">Exploits</a>
+    <a href="../index.html#get-book" style="color:var(--accent); margin-top:8px;">Get the Book &rarr;</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label fade-in">The Complete Library</span>
+      <h1 class="fade-in fade-in-delay-1">Other Books</h1>
+      <p class="fade-in fade-in-delay-2" style="margin-top:16px;">
+        Every title is a weapon for your spiritual arsenal &mdash; written to equip, challenge, and set ablaze.
+      </p>
+    </div>
+  </section>
+
+  <!-- BOOKS LIST -->
+  <section class="section" style="background:var(--bg-dark);">
+    <div class="container">
+
+      <div class="book-listing-card fade-in">
+        <div class="book-listing-cover" style="background:linear-gradient(145deg, #0a1a0a, #102d10, #0a1808);">
+          <div class="mini-cross"></div>
+          <div class="mini-book-title">Weapons of Our Warfare</div>
+        </div>
+        <div class="book-listing-body">
+          <span class="book-genre">Spiritual Warfare &bull; Kingdom Living</span>
+          <h3>Weapons of Our Warfare</h3>
+          <p>
+            A comprehensive, no-holds-barred guide to the spiritual weapons God has placed at every believer&rsquo;s disposal. More than theory &mdash; this is a practitioner&rsquo;s handbook for those who refuse to live in spiritual defeat. Covering prayer, fasting, the Word, praise, and prophetic declaration, this book will transform your approach to spiritual conflict.
+          </p>
+          <div class="book-actions">
+            <a href="#" class="btn btn-primary btn-sm">Order Print</a>
+            <a href="#" class="btn btn-outline btn-sm">Get eBook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-listing-card fade-in fade-in-delay-1">
+        <div class="book-listing-cover" style="background:linear-gradient(145deg, #0a0a1a, #10102d, #080818);">
+          <div class="mini-cross"></div>
+          <div class="mini-book-title">The Praying Church</div>
+        </div>
+        <div class="book-listing-body">
+          <span class="book-genre">Intercession &bull; Corporate Prayer</span>
+          <h3>The Praying Church</h3>
+          <p>
+            In an age of busyness and distraction, many congregations have traded their prayer altars for programs. This book is a bold call to return to the place of corporate intercession &mdash; and a practical guide for how to build and sustain a genuine culture of prayer in your local church.
+          </p>
+          <div class="book-actions">
+            <a href="#" class="btn btn-primary btn-sm">Order Print</a>
+            <a href="#" class="btn btn-outline btn-sm">Get eBook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-listing-card fade-in fade-in-delay-2">
+        <div class="book-listing-cover" style="background:linear-gradient(145deg, #1a1000, #2d2000, #1a1500);">
+          <div class="mini-cross"></div>
+          <div class="mini-book-title">Daughters of the King</div>
+        </div>
+        <div class="book-listing-body">
+          <span class="book-genre">Women in Ministry &bull; Identity</span>
+          <h3>Daughters of the King</h3>
+          <p>
+            A powerful and liberating exploration of the God-given identity, calling, and authority of women in the Kingdom of God. Drawing from scripture and real testimonies, this book dismantles false limitations and calls women to walk fully in their divine purpose &mdash; without apology.
+          </p>
+          <div class="book-actions">
+            <a href="#" class="btn btn-primary btn-sm">Order Print</a>
+            <a href="#" class="btn btn-outline btn-sm">Get eBook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-listing-card fade-in fade-in-delay-3">
+        <div class="book-listing-cover" style="background:linear-gradient(145deg, #1a0a10, #2d1020, #1a0815);">
+          <div class="mini-cross"></div>
+          <div class="mini-book-title">Bold &amp; Unashamed</div>
+        </div>
+        <div class="book-listing-body">
+          <span class="book-genre">Evangelism &bull; Boldness</span>
+          <h3>Bold &amp; Unashamed: Evangelism in a Hostile World</h3>
+          <p>
+            Fear has silenced too many believers. This book confronts the culture of silence that has crept into the Church and re-ignites the flame of fearless gospel proclamation. Full of practical guidance, courageous stories, and scriptural encouragement for sharing the faith in any context.
+          </p>
+          <div class="book-actions">
+            <a href="#" class="btn btn-primary btn-sm">Order Print</a>
+            <a href="#" class="btn btn-outline btn-sm">Get eBook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-listing-card fade-in">
+        <div class="book-listing-cover" style="background:linear-gradient(145deg, #0a1510, #102518, #081810);">
+          <div class="mini-cross"></div>
+          <div class="mini-book-title">The Daniel Generation</div>
+        </div>
+        <div class="book-listing-body">
+          <span class="book-genre">Youth &bull; Discipleship &bull; Integrity</span>
+          <h3>The Daniel Generation</h3>
+          <p>
+            What does it look like to be a young person of uncompromising faith in a world that demands conformity? Using the life of Daniel as its framework, this book speaks directly to the next generation &mdash; calling them to stand apart, stand strong, and discover that faithfulness to God is the most radical thing they can do.
+          </p>
+          <div class="book-actions">
+            <a href="#" class="btn btn-primary btn-sm">Order Print</a>
+            <a href="#" class="btn btn-outline btn-sm">Get eBook</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="section newsletter-section">
+    <div class="container">
+      <div class="newsletter-box fade-in">
+        <span class="section-label">Be the First to Know</span>
+        <h2>New Releases &amp; Discounts</h2>
+        <p>Subscribe to receive announcements about new publications and exclusive subscriber discounts.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="newsletter-privacy">Unsubscribe at any time. No spam.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo" style="display:inline-flex;">
+            <span class="logo-main">Equipping Hands</span>
+            <span class="logo-sub">Ministries</span>
+          </a>
+          <p class="footer-desc">Raising up a generation of uncompromising believers who walk in Kingdom authority.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">&#128197;</a>
+            <a href="#" class="social-link">𝕏</a>
+            <a href="#" class="social-link">&#9654;</a>
+            <a href="#" class="social-link">&#128247;</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="../index.html#get-book">Get the Book</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Books</h5>
+          <ul class="footer-links">
+            <li><a href="../index.html">Kiss of Death</a></li>
+            <li><a href="other-books.html">Other Books</a></li>
+            <li><a href="upcoming-books.html">Upcoming</a></li>
+            <li><a href="exploits.html">Exploits</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-links">
+            <li><a href="mailto:info@equipinghands.org">info@equipinghands.org</a></li>
+            <li><a href="#">Bulk Orders</a></li>
+            <li><a href="#">Partner With Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Equipping Hands Ministries. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Upcoming Books from Equipping Hands Ministries — future releases coming soon." />
+  <title>Upcoming Books | The Church &amp; Kiss of Death</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .upcoming-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 32px;
+      align-items: start;
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+    .upcoming-card:hover {
+      border-color: var(--border);
+      box-shadow: var(--shadow-card);
+      transform: translateY(-2px);
+    }
+    .upcoming-card.featured-upcoming {
+      border-color: var(--border);
+      background: linear-gradient(135deg, var(--bg-card) 0%, rgba(201,168,76,0.05) 100%);
+    }
+    .upcoming-mini-cover {
+      width: 140px;
+      height: 196px;
+      border-radius: 4px 8px 8px 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      position: relative;
+      box-shadow: -4px 4px 16px rgba(0,0,0,0.5);
+      flex-shrink: 0;
+    }
+    .upcoming-mini-cover::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 8px;
+      border-radius: 4px 0 0 4px;
+      background: rgba(0,0,0,0.4);
+    }
+    .upcoming-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 100px;
+      padding: 5px 14px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .label-soon    { background: rgba(201,168,76,0.15); color: var(--accent); border: 1px solid var(--border); }
+    .label-writing { background: rgba(139,26,26,0.2); color: var(--crimson-light); border: 1px solid rgba(139,26,26,0.3); }
+    .label-research{ background: rgba(30,50,120,0.2); color: #7a9ff5; border: 1px solid rgba(30,50,120,0.3); }
+    .release-date {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .progress-bar-wrap {
+      margin-top: 16px;
+    }
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .progress-bar {
+      height: 4px;
+      background: var(--border-dim);
+      border-radius: 100px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--crimson), var(--accent));
+      border-radius: 100px;
+      transition: width 1.2s ease;
+    }
+    @media (max-width: 640px) {
+      .upcoming-card { grid-template-columns: 1fr; }
+      .upcoming-mini-cover { width: 120px; height: 168px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="nav-logo">
+        <span class="logo-main">Equipping Hands</span>
+        <span class="logo-sub">Ministries</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="other-books.html">Other Books</a></li>
+        <li><a href="upcoming-books.html" class="active">Upcoming Books</a></li>
+        <li><a href="exploits.html">Exploits</a></li>
+      </ul>
+      <a href="../index.html#get-book" class="btn btn-primary btn-sm nav-cta">Get the Book</a>
+      <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu">
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="other-books.html">Other Books</a>
+    <a href="upcoming-books.html">Upcoming Books</a>
+    <a href="exploits.html">Exploits</a>
+    <a href="../index.html#get-book" style="color:var(--accent); margin-top:8px;">Get the Book &rarr;</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label fade-in">Coming Soon</span>
+      <h1 class="fade-in fade-in-delay-1">Upcoming Books</h1>
+      <p class="fade-in fade-in-delay-2" style="margin-top:16px;">
+        What God is writing next. Subscribe below to be first in line when each new title drops.
+      </p>
+    </div>
+  </section>
+
+  <!-- UPCOMING BOOKS -->
+  <section class="section" style="background:var(--bg-dark);">
+    <div class="container" style="max-width:860px;">
+
+      <!-- Book 1 — Near Release -->
+      <div class="upcoming-card featured-upcoming fade-in">
+        <div class="upcoming-mini-cover" style="background:linear-gradient(145deg,#1a0a0a,#3d1515);">
+          <div style="font-size:1.8rem; margin-bottom:10px;">&#128737;</div>
+          <div style="font-family:'Playfair Display',serif; font-size:0.62rem; color:var(--text-primary); line-height:1.3;">Wolves in the Pulpit</div>
+        </div>
+        <div>
+          <span class="upcoming-label label-soon">&#9679; Coming Soon</span>
+          <p class="release-date">Expected: Q3 2026</p>
+          <h3 style="font-size:1.5rem; margin-bottom:12px;">Wolves in the Pulpit: Identifying False Prophets in the Last Days</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.75; margin-bottom:16px;">
+            The most devastating deceptions do not come from outside the church. They come from behind the pulpit. This companion volume to <em>The Church and Kiss of Death</em> delivers a fearless, biblically precise framework for identifying and responding to false prophets and teachers &mdash; with wisdom, love, and uncompromising faithfulness to the Word.
+          </p>
+          <div class="progress-bar-wrap">
+            <div class="progress-label">
+              <span>Manuscript Progress</span>
+              <span style="color:var(--accent);">85%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width:85%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book 2 -->
+      <div class="upcoming-card fade-in fade-in-delay-1">
+        <div class="upcoming-mini-cover" style="background:linear-gradient(145deg,#0a0a1a,#10102d);">
+          <div style="font-size:1.8rem; margin-bottom:10px;">&#128591;</div>
+          <div style="font-family:'Playfair Display',serif; font-size:0.62rem; color:var(--text-primary); line-height:1.3;">The Last Hour Church</div>
+        </div>
+        <div>
+          <span class="upcoming-label label-writing">&#9998; In Writing</span>
+          <p class="release-date">Expected: Q1 2027</p>
+          <h3 style="font-size:1.4rem; margin-bottom:12px;">The Last Hour Church: Prepared for His Return</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.75; margin-bottom:16px;">
+            An eschatological call to readiness. As prophetic signs multiply on the world stage, this book cuts through sensationalism to deliver a sober, practical, and hope-filled guide for what it means to be a Church truly ready for Christ&rsquo;s return &mdash; not in fear, but in confident, expectant faith.
+          </p>
+          <div class="progress-bar-wrap">
+            <div class="progress-label">
+              <span>Manuscript Progress</span>
+              <span style="color:var(--crimson-light);">52%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width:52%; background:linear-gradient(90deg,#8b1a1a,#c94c4c);"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book 3 -->
+      <div class="upcoming-card fade-in fade-in-delay-2">
+        <div class="upcoming-mini-cover" style="background:linear-gradient(145deg,#0a1a0a,#102d10);">
+          <div style="font-size:1.8rem; margin-bottom:10px;">&#127758;</div>
+          <div style="font-family:'Playfair Display',serif; font-size:0.62rem; color:var(--text-primary); line-height:1.3;">Kingdom Now, Kingdom Come</div>
+        </div>
+        <div>
+          <span class="upcoming-label label-writing">&#9998; In Writing</span>
+          <p class="release-date">Expected: Q2 2027</p>
+          <h3 style="font-size:1.4rem; margin-bottom:12px;">Kingdom Now, Kingdom Come: Theology for the Marketplace</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.75; margin-bottom:16px;">
+            The Kingdom of God was never meant to be confined to church buildings. This book equips believers to carry Kingdom culture into every sphere of life &mdash; business, government, education, arts, and family &mdash; bridging the gap between Sunday worship and Monday reality.
+          </p>
+          <div class="progress-bar-wrap">
+            <div class="progress-label">
+              <span>Manuscript Progress</span>
+              <span style="color:var(--crimson-light);">30%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width:30%; background:linear-gradient(90deg,#8b1a1a,#c94c4c);"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book 4 — Research Phase -->
+      <div class="upcoming-card fade-in fade-in-delay-3">
+        <div class="upcoming-mini-cover" style="background:linear-gradient(145deg,#1a1000,#2d2000);">
+          <div style="font-size:1.8rem; margin-bottom:10px;">&#128293;</div>
+          <div style="font-family:'Playfair Display',serif; font-size:0.62rem; color:var(--text-primary); line-height:1.3;">Fire &amp; Water</div>
+        </div>
+        <div>
+          <span class="upcoming-label label-research">&#128270; Research Phase</span>
+          <p class="release-date">Expected: 2028</p>
+          <h3 style="font-size:1.4rem; margin-bottom:12px;">Fire &amp; Water: The Holy Spirit and the Word in Perfect Tension</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.75; margin-bottom:16px;">
+            A theological and practical exploration of the essential balance between Spirit-led experience and Word-anchored truth &mdash; addressing both dead orthodoxy and rootless emotionalism, and charting the course to authentic, sustainable Kingdom Christianity.
+          </p>
+          <div class="progress-bar-wrap">
+            <div class="progress-label">
+              <span>Manuscript Progress</span>
+              <span style="color:#7a9ff5;">8%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width:8%; background:linear-gradient(90deg,#1e3278,#4a6cd4);"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER / PREORDER ALERT -->
+  <section class="section newsletter-section">
+    <div class="container">
+      <div class="newsletter-box fade-in">
+        <span class="section-label">&#128276; Pre-Launch Notifications</span>
+        <h2>Be First When We Launch</h2>
+        <p>Subscribe and we&rsquo;ll notify you the moment a new title is available for pre-order or purchase &mdash; plus exclusive early-bird discounts.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Notify Me</button>
+        </form>
+        <p class="newsletter-privacy">No spam. Unsubscribe any time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo" style="display:inline-flex;">
+            <span class="logo-main">Equipping Hands</span>
+            <span class="logo-sub">Ministries</span>
+          </a>
+          <p class="footer-desc">Raising up a generation of uncompromising believers who walk in Kingdom authority.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">&#128197;</a>
+            <a href="#" class="social-link">𝕏</a>
+            <a href="#" class="social-link">&#9654;</a>
+            <a href="#" class="social-link">&#128247;</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="../index.html#get-book">Get the Book</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Books</h5>
+          <ul class="footer-links">
+            <li><a href="../index.html">Kiss of Death</a></li>
+            <li><a href="other-books.html">Other Books</a></li>
+            <li><a href="upcoming-books.html">Upcoming</a></li>
+            <li><a href="exploits.html">Exploits</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-links">
+            <li><a href="mailto:info@equipinghands.org">info@equipinghands.org</a></li>
+            <li><a href="#">Bulk Orders</a></li>
+            <li><a href="#">Partner With Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Equipping Hands Ministries. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Blog — Teachings, insights, and reflections from Equipping Hands Ministries." />
+  <title>Blog | The Church &amp; Kiss of Death</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .blog-filter {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+    .filter-btn {
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: 1.5px solid var(--border-dim);
+      background: transparent;
+      color: var(--text-secondary);
+      transition: var(--transition);
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--accent-dim);
+      border-color: var(--border);
+      color: var(--accent);
+    }
+    .blog-main-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 0;
+      margin-bottom: 48px;
+      transition: var(--transition);
+    }
+    .blog-main-card:hover {
+      border-color: var(--border);
+      box-shadow: var(--shadow-card);
+    }
+    .blog-main-img {
+      min-height: 300px;
+      background: linear-gradient(135deg, #1a0a0a 0%, #3d1515 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+    }
+    .blog-main-body { padding: 40px 36px; display: flex; flex-direction: column; justify-content: center; }
+    .blog-main-body h2 { font-size: clamp(1.4rem, 2.5vw, 2rem); margin-bottom: 16px; line-height: 1.3; }
+    .blog-main-body p  { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 24px; }
+    .featured-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(201,168,76,0.15);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-radius: 100px;
+      padding: 4px 12px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 768px) {
+      .blog-main-card { grid-template-columns: 1fr; }
+      .blog-main-img  { min-height: 200px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="nav-logo">
+        <span class="logo-main">Equipping Hands</span>
+        <span class="logo-sub">Ministries</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="other-books.html">Other Books</a></li>
+        <li><a href="upcoming-books.html">Upcoming Books</a></li>
+        <li><a href="exploits.html">Exploits</a></li>
+      </ul>
+      <a href="../index.html#get-book" class="btn btn-primary btn-sm nav-cta">Get the Book</a>
+      <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu">
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="other-books.html">Other Books</a>
+    <a href="upcoming-books.html">Upcoming Books</a>
+    <a href="exploits.html">Exploits</a>
+    <a href="../index.html#get-book" style="color:var(--accent); margin-top:8px;">Get the Book &rarr;</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label fade-in">Teachings &amp; Reflections</span>
+      <h1 class="fade-in fade-in-delay-1">The Blog</h1>
+      <p class="fade-in fade-in-delay-2" style="margin-top:16px;">
+        Prophetic insight, biblical teaching, and honest commentary on faith, the Church, and Kingdom living.
+      </p>
+    </div>
+  </section>
+
+  <!-- BLOG CONTENT -->
+  <section class="section" style="background:var(--bg-dark);">
+    <div class="container">
+
+      <!-- Filter -->
+      <div class="blog-filter fade-in">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Discernment</button>
+        <button class="filter-btn">Theology</button>
+        <button class="filter-btn">Authority</button>
+        <button class="filter-btn">Intercession</button>
+        <button class="filter-btn">Leadership</button>
+        <button class="filter-btn">Revival</button>
+      </div>
+
+      <!-- Featured Post -->
+      <div class="blog-main-card fade-in">
+        <div class="blog-main-img">&#9763;</div>
+        <div class="blog-main-body">
+          <span class="featured-badge">&#9733; Featured Post</span>
+          <div class="blog-meta" style="margin-bottom:12px;">
+            <span class="blog-tag">Discernment</span>
+            <span class="blog-date">June 2026</span>
+          </div>
+          <h2>Seven Signs Your Church May Be Under a Spirit of Compromise</h2>
+          <p>
+            Not every spiritual problem announces itself loudly. Some of the most dangerous shifts in a congregation happen slowly, imperceptibly &mdash; until the DNA of the church has been fundamentally altered. Here are seven warning signs that demand immediate attention.
+          </p>
+          <a href="#" class="btn btn-primary">Read Full Article</a>
+        </div>
+      </div>
+
+      <!-- Post Grid -->
+      <div class="blog-grid">
+        <article class="blog-card fade-in fade-in-delay-1">
+          <div class="blog-card-img" style="background:linear-gradient(135deg,#1a1a26,#2d1010);">&#128737;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Theology</span>
+              <span class="blog-date">May 2026</span>
+            </div>
+            <h3>Judas and the Modern Church: Parallels We Can&rsquo;t Ignore</h3>
+            <p>Examining the sobering parallels between the betrayal in Gethsemane and subtle compromises normalised in today&rsquo;s church culture.</p>
+            <a href="#" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in fade-in-delay-2">
+          <div class="blog-card-img" style="background:linear-gradient(135deg,#1a261a,#102d10);">&#128081;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Authority</span>
+              <span class="blog-date">April 2026</span>
+            </div>
+            <h3>Walking in Kingdom Authority Without Arrogance</h3>
+            <p>How to stand in the full authority God has given without falling into pride &mdash; the balance every Spirit-filled believer must learn.</p>
+            <a href="#" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in fade-in-delay-3">
+          <div class="blog-card-img" style="background:linear-gradient(135deg,#261a1a,#3d1515);">&#128591;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Intercession</span>
+              <span class="blog-date">March 2026</span>
+            </div>
+            <h3>The Intercessor&rsquo;s War: Praying for a Compromised Church</h3>
+            <p>When prayer is the only weapon left &mdash; practical intercession strategies for believers grieved by the state of the Church.</p>
+            <a href="#" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in fade-in-delay-1">
+          <div class="blog-card-img" style="background:linear-gradient(135deg,#1a1a26,#101022);">&#9878;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Leadership</span>
+              <span class="blog-date">February 2026</span>
+            </div>
+            <h3>What to Do When Your Pastor Preaches Half-Truths</h3>
+            <p>A balanced, mature approach to navigating doctrinal compromise in leadership &mdash; without causing unnecessary division.</p>
+            <a href="#" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in fade-in-delay-2">
+          <div class="blog-card-img" style="background:linear-gradient(135deg,#261a10,#3d2d10);">&#128293;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Revival</span>
+              <span class="blog-date">January 2026</span>
+            </div>
+            <h3>Is Revival Still Possible? A Biblical &amp; Historical Answer</h3>
+            <p>When cynicism says it&rsquo;s too late, history and Scripture say otherwise. A deep look at the conditions and catalysts for genuine revival.</p>
+            <a href="#" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in fade-in-delay-3">
+          <div class="blog-card-img" style="background:linear-gradient(135deg,#1a2626,#102d2d);">&#127756;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Discernment</span>
+              <span class="blog-date">December 2025</span>
+            </div>
+            <h3>The Seduction of Comfort: How Prosperity Gospel Kills the Church</h3>
+            <p>A careful, fair-minded critique of how the prosperity gospel framework has opened the door to spiritual compromise on a massive scale.</p>
+            <a href="#" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Pagination -->
+      <div style="display:flex; justify-content:center; align-items:center; gap:8px; margin-top:56px;" class="fade-in">
+        <button class="filter-btn active" style="border-radius:var(--radius);">1</button>
+        <button class="filter-btn" style="border-radius:var(--radius);">2</button>
+        <button class="filter-btn" style="border-radius:var(--radius);">3</button>
+        <span style="color:var(--text-muted); padding:0 8px;">&hellip;</span>
+        <button class="filter-btn" style="border-radius:var(--radius);">Next &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="section newsletter-section">
+    <div class="container">
+      <div class="newsletter-box fade-in">
+        <span class="section-label">Never Miss a Post</span>
+        <h2>Subscribe to the Blog</h2>
+        <p>Get new articles and teachings delivered straight to your inbox every week.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="newsletter-privacy">No spam. Unsubscribe any time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo" style="display:inline-flex;">
+            <span class="logo-main">Equipping Hands</span>
+            <span class="logo-sub">Ministries</span>
+          </a>
+          <p class="footer-desc">Raising up a generation of uncompromising believers who walk in Kingdom authority.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">&#128197;</a>
+            <a href="#" class="social-link">𝕏</a>
+            <a href="#" class="social-link">&#9654;</a>
+            <a href="#" class="social-link">&#128247;</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="../index.html#get-book">Get the Book</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Books</h5>
+          <ul class="footer-links">
+            <li><a href="../index.html">Kiss of Death</a></li>
+            <li><a href="other-books.html">Other Books</a></li>
+            <li><a href="upcoming-books.html">Upcoming</a></li>
+            <li><a href="exploits.html">Exploits</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-links">
+            <li><a href="mailto:info@equipinghands.org">info@equipinghands.org</a></li>
+            <li><a href="#">Speaking</a></li>
+            <li><a href="#">Partner With Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Equipping Hands Ministries. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

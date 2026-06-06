@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Church and Kiss of Death — a gripping exploration of faith, compromise, and spiritual survival. A book by Equipping Hands Ministries." />
+  <title>The Church &amp; Kiss of Death</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Page-specific styles */
+    .hero-scroll-hint {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      opacity: 0.4;
+      animation: bounce 2.4s ease infinite;
+    }
+    .hero-scroll-hint span {
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .scroll-arrow {
+      width: 20px;
+      height: 20px;
+      border-right: 2px solid var(--text-secondary);
+      border-bottom: 2px solid var(--text-secondary);
+      transform: rotate(45deg);
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(8px); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">Equipping Hands</span>
+        <span class="logo-sub">Ministries</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="pages/about.html">About</a></li>
+        <li><a href="pages/blog.html">Blog</a></li>
+        <li><a href="pages/other-books.html">Other Books</a></li>
+        <li><a href="pages/upcoming-books.html">Upcoming Books</a></li>
+        <li><a href="pages/exploits.html">Exploits</a></li>
+      </ul>
+      <a href="#get-book" class="btn btn-primary btn-sm nav-cta">Get the Book</a>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="pages/about.html">About</a>
+    <a href="pages/blog.html">Blog</a>
+    <a href="pages/other-books.html">Other Books</a>
+    <a href="pages/upcoming-books.html">Upcoming Books</a>
+    <a href="pages/exploits.html">Exploits</a>
+    <a href="#get-book" style="color:var(--accent); margin-top:8px;">Get the Book &rarr;</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container hero-inner">
+      <!-- Text side -->
+      <div class="hero-text">
+        <div class="hero-badge fade-in">
+          <span></span> New Release &mdash; Equipping Hands Ministries
+        </div>
+
+        <h1 class="hero-title fade-in fade-in-delay-1">
+          The Church &amp;
+          <span class="line-kiss">Kiss of Death</span>
+        </h1>
+
+        <p class="hero-desc fade-in fade-in-delay-2">
+          A fearless investigation into how spiritual compromise silently destroys the Church from within &mdash; and the divine tools God has given His people to stand firm, resist the enemy, and walk in true Kingdom authority.
+        </p>
+
+        <div class="hero-actions fade-in fade-in-delay-3">
+          <a href="#get-book" class="btn btn-primary">
+            &#128213; Order Your Copy
+          </a>
+          <a href="pages/about.html" class="btn btn-outline">
+            Learn More
+          </a>
+        </div>
+
+        <div class="hero-stats fade-in fade-in-delay-4">
+          <div class="stat-item">
+            <span class="stat-num" data-target="12" data-suffix="+">&mdash;</span>
+            <span class="stat-label">Chapters</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="5000" data-suffix="+">&mdash;</span>
+            <span class="stat-label">Readers</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="4" data-suffix=".8&#9733;">&mdash;</span>
+            <span class="stat-label">Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book cover -->
+      <div class="book-cover-wrap fade-in fade-in-delay-2">
+        <div class="book-cover-glow"></div>
+        <div class="book-cover">
+          <div class="book-cross"></div>
+          <div class="book-title-text">
+            The Church &amp;
+            <span class="kiss">Kiss of Death</span>
+          </div>
+          <div class="book-author-text">Equipping Hands</div>
+          <div class="book-ornament"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ABOUT PREVIEW -->
+  <section class="section about-section" id="about-preview">
+    <div class="container grid-2">
+      <div>
+        <span class="section-label fade-in">About the Book</span>
+        <h2 class="section-title fade-in fade-in-delay-1">
+          When Silence Becomes a <span class="text-crimson">Deadly Kiss</span>
+        </h2>
+
+        <p class="about-text fade-in fade-in-delay-2">
+          In the corridors of modern Christianity, a dangerous seduction is unfolding. The Church — called to be a pillar and ground of truth &mdash; is being lulled into spiritual slumber by the most subtle of betrayals: the kiss of compromise.
+        </p>
+
+        <div class="quote-block fade-in fade-in-delay-2">
+          <blockquote>
+            "As Judas betrayed Christ with a kiss, so too does spiritual compromise clothe itself in familiarity and warmth &mdash; before striking at the very soul of the Body."
+          </blockquote>
+          <cite>&mdash; From Chapter 3</cite>
+        </div>
+
+        <p class="about-text fade-in fade-in-delay-3">
+          Drawing on deep scriptural roots, prophetic insight, and real-world observations from decades of ministry, this book equips believers with the discernment and courage to identify, confront, and overcome the forces that seek to bring the Church to its knees.
+        </p>
+
+        <a href="pages/about.html" class="btn btn-outline fade-in fade-in-delay-3" style="margin-top:28px;">
+          Full About Page &rarr;
+        </a>
+
+        <div class="author-card fade-in fade-in-delay-4">
+          <div class="author-avatar">E</div>
+          <div class="author-info">
+            <h4>Equipping Hands Ministries</h4>
+            <p>Kingdom-focused ministry training believers to stand in God&rsquo;s authority and serve His Church with power and integrity.</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="themes-grid" style="margin-top:0;">
+          <div class="theme-card fade-in fade-in-delay-1">
+            <div class="theme-icon">&#9763;</div>
+            <h3>Spiritual Betrayal</h3>
+            <p>Uncovering how the enemy uses familiar faces, comfortable doctrines, and cultural pressure to neutralise the Church.</p>
+          </div>
+          <div class="theme-card fade-in fade-in-delay-2">
+            <div class="theme-icon">&#128737;</div>
+            <h3>Prophetic Discernment</h3>
+            <p>Developing the gift of spiritual sight to recognize compromise before it takes root in your congregation.</p>
+          </div>
+          <div class="theme-card fade-in fade-in-delay-3">
+            <div class="theme-icon">&#9876;</div>
+            <h3>Kingdom Authority</h3>
+            <p>Reclaiming the God-given authority that every believer carries &mdash; and learning to exercise it with wisdom.</p>
+          </div>
+          <div class="theme-card fade-in fade-in-delay-4">
+            <div class="theme-icon">&#128081;</div>
+            <h3>The Overcoming Church</h3>
+            <p>A vision for a victorious, uncompromising Church that stands strong in the last days.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- BLOG PREVIEW -->
+  <section class="section blog-section" id="blog-preview">
+    <div class="container">
+      <div class="flex" style="justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;">
+        <div>
+          <span class="section-label fade-in">Latest from the Blog</span>
+          <h2 class="section-title fade-in fade-in-delay-1">Insights &amp; Reflections</h2>
+        </div>
+        <a href="pages/blog.html" class="btn btn-outline btn-sm fade-in">View All Posts</a>
+      </div>
+
+      <div class="blog-grid">
+        <article class="blog-card fade-in fade-in-delay-1">
+          <div class="blog-card-img">&#9763;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Discernment</span>
+              <span class="blog-date">May 2026</span>
+            </div>
+            <h3>Seven Signs Your Church May Be Compromised</h3>
+            <p>A practical guide for pastors and believers to identify the early warning signs before spiritual compromise takes deep root in a congregation.</p>
+            <a href="pages/blog.html" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in fade-in-delay-2">
+          <div class="blog-card-img">&#128737;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Theology</span>
+              <span class="blog-date">April 2026</span>
+            </div>
+            <h3>Judas and the Modern Church: Parallels We Can&rsquo;t Ignore</h3>
+            <p>Examining the sobering parallels between Judas Iscariot&rsquo;s betrayal and the subtle compromises normalised in today&rsquo;s church culture.</p>
+            <a href="pages/blog.html" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in fade-in-delay-3">
+          <div class="blog-card-img">&#128081;</div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-tag">Authority</span>
+              <span class="blog-date">March 2026</span>
+            </div>
+            <h3>Walking in Kingdom Authority Without Arrogance</h3>
+            <p>How to stand in the full authority God has given you while remaining clothed in humility, love, and submission to the Holy Spirit.</p>
+            <a href="pages/blog.html" class="blog-read-more">Read More &#8594;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- EXPLOITS TEASER -->
+  <section class="section exploits-section" id="exploits-preview">
+    <div class="container">
+      <div class="grid-2">
+        <div class="exploits-intro">
+          <span class="section-label fade-in">Exploits of Faith</span>
+          <h2 class="section-title fade-in fade-in-delay-1">
+            Stories That Prove <span class="text-accent">God Still Moves</span>
+          </h2>
+          <p class="section-subtitle fade-in fade-in-delay-2">
+            Real testimonies of believers who refused to bow to spiritual compromise &mdash; and witnessed the power of God break through in extraordinary ways.
+          </p>
+          <a href="pages/exploits.html" class="btn btn-primary fade-in fade-in-delay-3" style="margin-top:32px;">
+            Read All Exploits
+          </a>
+        </div>
+
+        <div class="exploits-list">
+          <div class="exploit-item fade-in fade-in-delay-1">
+            <div class="exploit-num">01</div>
+            <div class="exploit-content">
+              <h4>The Night the Deception Was Exposed</h4>
+              <p>How a small prayer group stood their ground and watched a false doctrine collapse under the weight of God&rsquo;s Word.</p>
+            </div>
+          </div>
+          <div class="exploit-item fade-in fade-in-delay-2">
+            <div class="exploit-num">02</div>
+            <div class="exploit-content">
+              <h4>Healing in the Face of Doubt</h4>
+              <p>A missionary who refused to accept the church&rsquo;s lukewarm stance and saw miraculous healings break out in three nations.</p>
+            </div>
+          </div>
+          <div class="exploit-item fade-in fade-in-delay-3">
+            <div class="exploit-num">03</div>
+            <div class="exploit-content">
+              <h4>Reclaiming a City for the Kingdom</h4>
+              <p>A united front of faithful believers took back spiritual ground in a city gripped by spiritual apathy and compromise.</p>
+            </div>
+          </div>
+          <div class="exploit-item fade-in fade-in-delay-4">
+            <div class="exploit-num">04</div>
+            <div class="exploit-content">
+              <h4>When the Pastor Said &ldquo;No More&rdquo;</h4>
+              <p>One pastor&rsquo;s courageous decision to preach the uncompromised truth &mdash; and the revival that followed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:56px;">
+        <span class="section-label fade-in">What Readers Say</span>
+        <h2 class="section-title fade-in fade-in-delay-1">Transformed Lives, Renewed Faith</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in fade-in-delay-1">
+          <div class="stars">
+            <span class="star">&#9733;</span><span class="star">&#9733;</span>
+            <span class="star">&#9733;</span><span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+          </div>
+          <p class="testimonial-text">
+            "This book shook me awake. I had been comfortable in my complacency for far too long. The author&rsquo;s bold diagnosis of the modern church is uncomfortable &mdash; and absolutely necessary."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:linear-gradient(135deg,#8b1a1a,#3d1515); color:var(--accent);">M</div>
+            <div>
+              <div class="testimonial-name">Minister Rachel M.</div>
+              <div class="testimonial-role">Women&rsquo;s Ministry Leader, Lagos</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in fade-in-delay-2">
+          <div class="stars">
+            <span class="star">&#9733;</span><span class="star">&#9733;</span>
+            <span class="star">&#9733;</span><span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+          </div>
+          <p class="testimonial-text">
+            "I read this in two sittings. The scriptural depth is remarkable. Every pastor should have this on their shelf &mdash; and more importantly, in their heart. A prophetic alarm for the Body of Christ."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:linear-gradient(135deg,#1a2d8b,#151a3d); color:var(--accent);">P</div>
+            <div>
+              <div class="testimonial-name">Pastor John O.</div>
+              <div class="testimonial-role">Senior Pastor, Nairobi</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in fade-in-delay-3">
+          <div class="stars">
+            <span class="star">&#9733;</span><span class="star">&#9733;</span>
+            <span class="star">&#9733;</span><span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+          </div>
+          <p class="testimonial-text">
+            "As a young believer, I was struggling to understand why the Church felt so powerless. This book gave me language, wisdom, and courage to pursue something deeper. Highly recommended."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:linear-gradient(135deg,#1a6b2d,#0d3016); color:var(--accent);">S</div>
+            <div>
+              <div class="testimonial-name">Sarah K.</div>
+              <div class="testimonial-role">Campus Ministry Leader, UK</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- GET THE BOOK -->
+  <section class="section" id="get-book" style="background:var(--bg-dark);">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:56px;">
+        <span class="section-label fade-in">Get Your Copy</span>
+        <h2 class="section-title fade-in fade-in-delay-1">Available Now</h2>
+        <p class="section-subtitle fade-in fade-in-delay-2" style="margin:0 auto 0;">
+          Order in print or digital format. Join thousands of believers who are waking up and standing firm.
+        </p>
+      </div>
+
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:20px; max-width:800px; margin:0 auto;">
+        <div class="theme-card fade-in fade-in-delay-1 text-center">
+          <div class="theme-icon" style="margin:0 auto 20px;">&#128213;</div>
+          <h3 style="margin-bottom:8px;">Paperback</h3>
+          <p style="margin-bottom:20px;">Perfect-bound, high-quality print edition.</p>
+          <a href="#" class="btn btn-primary btn-sm" style="width:100%; justify-content:center;">Order Print</a>
+        </div>
+        <div class="theme-card fade-in fade-in-delay-2 text-center">
+          <div class="theme-icon" style="margin:0 auto 20px;">&#128241;</div>
+          <h3 style="margin-bottom:8px;">eBook</h3>
+          <p style="margin-bottom:20px;">Kindle, ePub, and PDF formats available.</p>
+          <a href="#" class="btn btn-outline btn-sm" style="width:100%; justify-content:center;">Download</a>
+        </div>
+        <div class="theme-card fade-in fade-in-delay-3 text-center">
+          <div class="theme-icon" style="margin:0 auto 20px;">&#127911;</div>
+          <h3 style="margin-bottom:8px;">Audiobook</h3>
+          <p style="margin-bottom:20px;">Listen on the go &mdash; coming soon.</p>
+          <a href="#newsletter" class="btn btn-outline btn-sm" style="width:100%; justify-content:center; opacity:0.6; pointer-events:none;">Coming Soon</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- NEWSLETTER -->
+  <section class="section newsletter-section" id="newsletter">
+    <div class="container">
+      <div class="newsletter-box fade-in">
+        <span class="section-label">Stay Connected</span>
+        <h2>Join the Equipping Hands Community</h2>
+        <p>Receive teachings, announcements, blog posts, and exclusive content delivered directly to your inbox.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="newsletter-privacy">No spam, ever. Unsubscribe at any time. &nbsp;&#128274; Your privacy is protected.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="display:inline-flex;">
+            <span class="logo-main">Equipping Hands</span>
+            <span class="logo-sub">Ministries</span>
+          </a>
+          <p class="footer-desc">
+            Raising up a generation of uncompromising believers who walk in the full authority and power of the Kingdom of God.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">&#128197;</a>
+            <a href="#" class="social-link" aria-label="Twitter / X">𝕏</a>
+            <a href="#" class="social-link" aria-label="YouTube">&#9654;</a>
+            <a href="#" class="social-link" aria-label="Instagram">&#128247;</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/blog.html">Blog</a></li>
+            <li><a href="#get-book">Get the Book</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Books</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">The Church &amp; Kiss of Death</a></li>
+            <li><a href="pages/other-books.html">Other Books</a></li>
+            <li><a href="pages/upcoming-books.html">Upcoming Releases</a></li>
+            <li><a href="pages/exploits.html">Exploits</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-links">
+            <li><a href="mailto:info@equipinghands.org">info@equipinghands.org</a></li>
+            <li><a href="#">Speaking Invitations</a></li>
+            <li><a href="#">Bulk Orders</a></li>
+            <li><a href="#">Partner With Us</a></li>
+          </ul>
+          <div style="margin-top:20px; font-size:0.8rem; color:var(--text-muted); line-height:1.6;">
+            &#9993; Subscribe to receive new teachings and ministry updates.
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2026 Equipping Hands Ministries. All rights reserved.
+        </p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
