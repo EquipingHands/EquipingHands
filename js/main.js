@@ -123,6 +123,18 @@ if (bookCover) {
 }
 
 /* ===========================
+   Excerpt expand/collapse
+   =========================== */
+const excerptToggle = document.querySelector('.excerpt-toggle');
+if (excerptToggle) {
+  const excerptBody = document.querySelector('.excerpt-body');
+  excerptToggle.addEventListener('click', () => {
+    const expanded = excerptBody.classList.toggle('expanded');
+    excerptToggle.textContent = expanded ? 'Show Less' : 'Continue Reading Chapter One →';
+  });
+}
+
+/* ===========================
    Counter animation
    =========================== */
 function animateCounter(el) {
